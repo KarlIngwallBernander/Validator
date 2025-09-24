@@ -1,0 +1,52 @@
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/appsettings.Development.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/appsettings.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/omegakarl
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/omegakarl.deps.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/omegakarl.runtimeconfig.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/bin/Debug/net8.0/omegakarl.pdb
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.AssemblyInfoInputs.cache
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.AssemblyInfo.cs
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.csproj.CoreCompileInputs.cache
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.MvcApplicationPartsAssemblyInfo.cache
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets.build.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets.development.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets/msbuild.omegakarl.Microsoft.AspNetCore.StaticWebAssets.props
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets/msbuild.build.omegakarl.props
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.omegakarl.props
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.omegakarl.props
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/staticwebassets.pack.json
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/scopedcss/bundle/omegakarl.styles.css
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/refint/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.pdb
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/omegakarl.genruntimeconfig.cache
+/Users/karlingwallbernander/Desktop/Validering3.0/omegakarl/obj/Debug/net8.0/ref/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/appsettings.Development.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/appsettings.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl.deps.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl.runtimeconfig.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl.pdb
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.GeneratedMSBuildEditorConfig.editorconfig
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.AssemblyInfoInputs.cache
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.AssemblyInfo.cs
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.csproj.CoreCompileInputs.cache
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.MvcApplicationPartsAssemblyInfo.cache
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/staticwebassets.build.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/staticwebassets.development.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/scopedcss/bundle/omegakarl.styles.css
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/refint/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.pdb
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/omegakarl.genruntimeconfig.cache
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/ref/omegakarl.dll
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/bin/Debug/net8.0/omegakarl.staticwebassets.endpoints.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/karlingwallbernander/Desktop/Validering3.0 2/omegakarl/obj/Debug/net8.0/staticwebassets.build.json.cache
